@@ -18,7 +18,7 @@ repositories {
         url "https://maven.pkg.github.com/tevoteam/tevo-ads"
         credentials(HttpHeaderCredentials) {
             name = "thanhluu"
-            value = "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"
+            value = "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"
         }
         authentication {
             header(HttpHeaderAuthentication)
